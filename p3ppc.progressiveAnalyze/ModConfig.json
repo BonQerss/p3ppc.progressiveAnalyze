@@ -1,0 +1,29 @@
+{
+  "ModId": "p3ppc.progressiveAnalyze",
+  "ModName": "Progressive Analyze",
+  "ModAuthor": "Noradex",
+  "ModVersion": "1.0.0",
+  "ModDescription": "Analyze fills in as you fight instead of revealing everything at once.",
+  "ModDll": "p3ppc.progressiveAnalyze.dll",
+  "ModIcon": "Preview.png",
+  "CanUnload": false,
+  "HasExports": false,
+  "IsLibrary": false,
+  "IsUniversalMod": false,
+  "ModDependencies": [
+    "Reloaded.Memory.SigScan.ReloadedII",
+    "reloaded.sharedlib.hooks"
+  ],
+  "OptionalDependencies": [],
+  "SupportedAppId": [
+    "p3p.exe"
+  ],
+  "ModR2RManagedDll64": "x64/p3ppc.progressiveAnalyze.dll",
+  "PluginData": {
+    "GameBanana": {
+      "ItemType": "Mod",
+      "ItemId": 764436
+    }
+  },
+  "ProjectUrl": "https://gamebanana.com/mods/764436"
+}
